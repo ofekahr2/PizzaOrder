@@ -4,6 +4,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
@@ -35,5 +36,9 @@ public class SummaryActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+        TextView tvSummary = findViewById(R.id.tvSummary);
+        String size = getIntent().getStringExtra("size");
+        String crust = getIntent().getStringExtra("crust");
+        tvSummary.setText("ההזמנה שלך: פיצה " + size + " בעובי " + crust);
     }
 }

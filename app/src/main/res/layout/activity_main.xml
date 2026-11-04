@@ -51,6 +51,35 @@
 
     </RadioGroup>
 
+    <TextView
+        android:id="@+id/doughKindLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="בחרו סוג בצק:"
+        android:textSize="18sp" />
+
+    <RadioGroup
+        android:id="@+id/rgCrust"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbThin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="דק" />
+
+        <RadioButton
+            android:id="@+id/rbThick"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="עבה" />
+
+    </RadioGroup>
+
     <Button
         android:id="@+id/btnOrder"
         android:layout_width="match_parent"
